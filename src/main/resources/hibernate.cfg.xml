@@ -17,7 +17,7 @@
 
         <property name="hibernate.show_sql">true</property>
 
-        <mapping class="com.klef.fsad.exam.Shipment"/>
+        <mapping class="com.klef.fsad.exam.Booking"/>
 
     </session-factory>
 </hibernate-configuration>

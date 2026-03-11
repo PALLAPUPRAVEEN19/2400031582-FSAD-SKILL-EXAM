@@ -11,7 +11,7 @@ public class HibernateUtil
     {
         sessionFactory = new Configuration()
                 .configure()
-                .addAnnotatedClass(Shipment.class)
+                .addAnnotatedClass(Booking.class)
                 .buildSessionFactory();
     }
 
